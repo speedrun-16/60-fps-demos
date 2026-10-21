@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-10-17T18:00:00.439Z",
+  "updatedAt": "2026-10-21T00:00:00.420Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -532,9 +532,9 @@
       "manifest": "maps/deathrun_greenworld_v1/manifest.json"
     },
     "speedrun_tr": {
-      "n": 4,
+      "n": 5,
       "best": 17973,
-      "at": "2026-08-26T10:19:26.000Z",
+      "at": "2026-10-20T21:57:45.000Z",
       "manifest": "maps/speedrun_tr/manifest.json"
     },
     "speedrun_r3x": {
