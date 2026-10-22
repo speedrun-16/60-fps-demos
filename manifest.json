@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-10-21T18:00:00.652Z",
+  "updatedAt": "2026-10-22T18:00:00.444Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -686,6 +686,12 @@
       "best": 33140,
       "at": "2025-12-25T17:07:56Z",
       "manifest": "maps/speedrun_voidsanctum_beta2/manifest.json"
+    },
+    "deathrun_ssb": {
+      "n": 1,
+      "best": 16592,
+      "at": "2026-10-22T12:42:30.000Z",
+      "manifest": "maps/deathrun_ssb/manifest.json"
     },
     "speedrun_lumina_beta3": {
       "n": 2,

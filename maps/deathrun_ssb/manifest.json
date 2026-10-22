@@ -1,0 +1,35 @@
+{
+  "map": "deathrun_ssb",
+  "updatedAt": "2026-10-22T18:00:00.444Z",
+  "runs": [
+    {
+      "uid": "RUX589RQN",
+      "rid": 96152,
+      "hash": "8d9aa2f1cb522b07f3a3ea121cde5600385dd6887ae05a523e9f86ba1d6d24ce",
+      "t": 16592,
+      "sid": "STEAM_0:1:155808091",
+      "at": "2026-10-22T12:42:30.000Z",
+      "zip": "00016592_STEAM_0_1_155808091_20261022-124230.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "deathrun_ssb-20261022-#RUX589RQN.dem",
+          "off": 66,
+          "size": 144042
+        },
+        {
+          "type": "analysis",
+          "name": "deathrun_ssb-20261022-#RUX589RQN.analysis.json",
+          "off": 144184,
+          "size": 119958
+        },
+        {
+          "type": "replay",
+          "name": "96152.replay.xz",
+          "off": 264187,
+          "size": 19444
+        }
+      ]
+    }
+  ]
+}
