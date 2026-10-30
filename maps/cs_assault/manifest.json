@@ -1,0 +1,35 @@
+{
+  "map": "cs_assault",
+  "updatedAt": "2026-10-30T18:00:00.543Z",
+  "runs": [
+    {
+      "uid": "24PES7NG7",
+      "rid": 96853,
+      "hash": "bb2dfb9e11f6d573752c54714c75f891b2ec6bac8aef25186cddfdd80b543a9c",
+      "t": 12169,
+      "sid": "STEAM_0:1:408712",
+      "at": "2026-10-30T16:57:06.000Z",
+      "zip": "00012169_STEAM_0_1_408712_20261030-165706.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "cs_assault-20261030-#24PES7NG7.dem",
+          "off": 64,
+          "size": 129802
+        },
+        {
+          "type": "analysis",
+          "name": "cs_assault-20261030-#24PES7NG7.analysis.json",
+          "off": 129940,
+          "size": 102538
+        },
+        {
+          "type": "replay",
+          "name": "96853.replay.xz",
+          "off": 232523,
+          "size": 15372
+        }
+      ]
+    }
+  ]
+}
