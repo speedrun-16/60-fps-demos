@@ -6,8 +6,8 @@ Personal best demo archive for this map in the 60 FPS category.
 
 | Metric | Value |
 | :-- | --: |
-| Archived PBs | 11 |
-| Latest Update | 2026-09-20 |
+| Archived PBs | 12 |
+| Latest Update | 2026-11-06 |
 
 ## Structure
 
