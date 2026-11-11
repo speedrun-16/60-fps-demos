@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-11-06T18:00:05.402Z",
+  "updatedAt": "2026-11-11T18:00:00.437Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -140,6 +140,12 @@
       "best": 12143,
       "at": "2026-09-23T19:27:24.000Z",
       "manifest": "maps/speedrun_reloaded/manifest.json"
+    },
+    "speedrun_simple_easy": {
+      "n": 1,
+      "best": 23599,
+      "at": "2026-11-11T13:01:32.000Z",
+      "manifest": "maps/speedrun_simple_easy/manifest.json"
     },
     "speedrun_vbnstyle": {
       "n": 1,

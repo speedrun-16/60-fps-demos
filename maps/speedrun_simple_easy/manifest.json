@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_simple_easy",
+  "updatedAt": "2026-11-11T18:00:00.437Z",
+  "runs": [
+    {
+      "uid": "0SEXFGKSY",
+      "rid": 98036,
+      "hash": "de49005afb7f807e0c893ea9fc2c2d32029e9af9fb4d67497f78a4dae76bd5e7",
+      "t": 23599,
+      "sid": "STEAM_0:1:408712",
+      "at": "2026-11-11T13:01:32.000Z",
+      "zip": "00023599_STEAM_0_1_408712_20261111-130132.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_simple_easy-20261111-#0SEXFGKSY.dem",
+          "off": 74,
+          "size": 203372
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_simple_easy-20261111-#0SEXFGKSY.analysis.json",
+          "off": 203530,
+          "size": 167874
+        },
+        {
+          "type": "replay",
+          "name": "98036.replay.xz",
+          "off": 371449,
+          "size": 26980
+        }
+      ]
+    }
+  ]
+}
