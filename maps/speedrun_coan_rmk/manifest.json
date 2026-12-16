@@ -1,7 +1,36 @@
 {
   "map": "speedrun_coan_rmk",
-  "updatedAt": "2026-09-10T00:00:00.499Z",
+  "updatedAt": "2026-12-16T06:00:05.393Z",
   "runs": [
+    {
+      "uid": "JEMRDKPS1",
+      "rid": 100402,
+      "hash": "ea27d1256294148e06f39a0b00d39dde69b4d738085bdc15ba2ddc4d4dc3060a",
+      "t": 31661,
+      "sid": "STEAM_0:1:771348382",
+      "at": "2026-12-16T02:21:39.000Z",
+      "zip": "00031661_STEAM_0_1_771348382_20261216-022139.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_coan_rmk-20261216-#JEMRDKPS1.dem",
+          "off": 71,
+          "size": 250635
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_coan_rmk-20261216-#JEMRDKPS1.analysis.json",
+          "off": 250787,
+          "size": 217313
+        },
+        {
+          "type": "replay",
+          "name": "100402.replay.xz",
+          "off": 468146,
+          "size": 38568
+        }
+      ]
+    },
     {
       "uid": "REEISEAG0",
       "rid": 86209,

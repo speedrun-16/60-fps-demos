@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-11-11T18:00:00.437Z",
+  "updatedAt": "2026-12-16T06:00:05.393Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -28,9 +28,9 @@
       "manifest": "maps/speedrun_kwadrat/manifest.json"
     },
     "speedrun_coan_rmk": {
-      "n": 2,
-      "best": 31793,
-      "at": "2026-09-09T21:50:17.000Z",
+      "n": 3,
+      "best": 31661,
+      "at": "2026-12-16T02:21:39.000Z",
       "manifest": "maps/speedrun_coan_rmk/manifest.json"
     },
     "speedrun_perspective_beta3": {
@@ -464,6 +464,12 @@
       "best": 7722,
       "at": "2025-11-10T02:08:41Z",
       "manifest": "maps/speedrun_faster/manifest.json"
+    },
+    "speedrun_illumination": {
+      "n": 1,
+      "best": 30890,
+      "at": "2026-12-16T03:45:18.000Z",
+      "manifest": "maps/speedrun_illumination/manifest.json"
     },
     "speedrun_neocist": {
       "n": 6,
