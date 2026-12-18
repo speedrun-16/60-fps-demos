@@ -7,8 +7,8 @@ Map-level archive directory for the 60 FPS category.
 | Metric | Value |
 | :-- | --: |
 | Maps | 214 |
-| Archived PBs | 502 |
-| Latest Update | 2026-12-16 |
+| Archived PBs | 503 |
+| Latest Update | 2026-12-18 |
 
 ## Structure
 
