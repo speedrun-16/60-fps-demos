@@ -1,6 +1,6 @@
 {
   "map": "speedrun_r3x_final",
-  "updatedAt": "2026-06-19T05:45:32.747830Z",
+  "updatedAt": "2026-12-19T12:00:05.825Z",
   "runs": [
     {
       "uid": "834UY78MU",
@@ -57,6 +57,35 @@
           "name": "57709.replay.xz",
           "off": 290550,
           "size": 20424
+        }
+      ]
+    },
+    {
+      "uid": "B2QRT3TWZ",
+      "rid": 101001,
+      "hash": "d0729846becf91cc91c7f8aac6dd8013edeb465bf2494407745e6c229d5aa441",
+      "t": 17215,
+      "sid": "STEAM_0:1:49633955",
+      "at": "2026-12-19T11:09:33.000Z",
+      "zip": "00017215_STEAM_0_1_49633955_20261219-110933.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_r3x_final-20261219-#B2QRT3TWZ.dem",
+          "off": 72,
+          "size": 156661
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_r3x_final-20261219-#B2QRT3TWZ.analysis.json",
+          "off": 156815,
+          "size": 122605
+        },
+        {
+          "type": "replay",
+          "name": "101001.replay.xz",
+          "off": 279466,
+          "size": 19692
         }
       ]
     },

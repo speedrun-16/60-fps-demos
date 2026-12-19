@@ -1,6 +1,6 @@
 {
   "map": "speedrun_runners",
-  "updatedAt": "2026-08-26T12:00:00.829Z",
+  "updatedAt": "2026-12-19T12:00:05.823Z",
   "runs": [
     {
       "uid": "FATZXKVC5",
@@ -32,6 +32,35 @@
       ]
     },
     {
+      "uid": "NSZB7U2GQ",
+      "rid": 100912,
+      "hash": "a2ac5ecc9e97974ed64e2cc512f60214404be3b0ce84e1feacf1632148d6b336",
+      "t": 16700,
+      "sid": "STEAM_0:1:771348382",
+      "at": "2026-12-19T08:26:15.000Z",
+      "zip": "00016700_STEAM_0_1_771348382_20261219-082615.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_runners-20261219-#NSZB7U2GQ.dem",
+          "off": 70,
+          "size": 148053
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_runners-20261219-#NSZB7U2GQ.analysis.json",
+          "off": 148203,
+          "size": 128033
+        },
+        {
+          "type": "replay",
+          "name": "100912.replay.xz",
+          "off": 276282,
+          "size": 19876
+        }
+      ]
+    },
+    {
       "uid": "9TROZRQIU",
       "rid": 86362,
       "hash": "c775bd5f44fa65c99d9b15fb98833140d736f18661b0806023eee3640cb731b0",
@@ -57,35 +86,6 @@
           "name": "86362.replay.xz",
           "off": 308326,
           "size": 19968
-        }
-      ]
-    },
-    {
-      "uid": "L2VJ4VA4P",
-      "rid": 48131,
-      "hash": "76b02c08b76d4279091ed16d9d31a9ed35caaa583a96f51dda7dd5c8798f0f88",
-      "t": 16740,
-      "sid": "STEAM_0:1:771348382",
-      "at": "2026-05-04T03:20:33Z",
-      "zip": "00016740_STEAM_0_1_771348382_20260504-032033.zip",
-      "files": [
-        {
-          "type": "analysis",
-          "name": "speedrun_runners-20260504-#L2VJ4VA4P.analysis.json",
-          "off": 80,
-          "size": 128587
-        },
-        {
-          "type": "dem",
-          "name": "speedrun_runners-20260504-#L2VJ4VA4P.dem",
-          "off": 128737,
-          "size": 144734
-        },
-        {
-          "type": "replay",
-          "name": "48131.replay.xz",
-          "off": 273516,
-          "size": 20340
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "map": "speedrun_confusion3",
-  "updatedAt": "2026-08-25T00:00:00.447Z",
+  "updatedAt": "2026-12-19T12:00:05.824Z",
   "runs": [
     {
       "uid": "ZW3K51O25",
@@ -32,31 +32,31 @@
       ]
     },
     {
-      "uid": "RP9HHO7ZP",
-      "rid": 78804,
-      "hash": "cf95a16f735c3756f7d453e61434ffe591a43a38454b5f1a9486d83a5b96f4fd",
-      "t": 16875,
+      "uid": "EJOAFU1ZJ",
+      "rid": 101016,
+      "hash": "3351abf624f7ad5bca9c37eb171af14283cfe1f422df1b3bae01e109ef75dd05",
+      "t": 16742,
       "sid": "STEAM_0:1:771348382",
-      "at": "2026-08-07T10:49:01.000Z",
-      "zip": "00016875_STEAM_0_1_771348382_20260807-104901.zip",
+      "at": "2026-12-19T11:53:50.000Z",
+      "zip": "00016742_STEAM_0_1_771348382_20261219-115350.zip",
       "files": [
         {
           "type": "dem",
-          "name": "speedrun_confusion3-20260807-#RP9HHO7ZP.dem",
+          "name": "speedrun_confusion3-20261219-#EJOAFU1ZJ.dem",
           "off": 73,
-          "size": 160378
+          "size": 161374
         },
         {
           "type": "analysis",
-          "name": "speedrun_confusion3-20260807-#RP9HHO7ZP.analysis.json",
-          "off": 160534,
-          "size": 120371
+          "name": "speedrun_confusion3-20261219-#EJOAFU1ZJ.analysis.json",
+          "off": 161530,
+          "size": 120239
         },
         {
           "type": "replay",
-          "name": "78804.replay.xz",
-          "off": 280950,
-          "size": 20940
+          "name": "101016.replay.xz",
+          "off": 281815,
+          "size": 20836
         }
       ]
     },
@@ -115,6 +115,35 @@
           "name": "9922.replay.xz",
           "off": 277873,
           "size": 21268
+        }
+      ]
+    },
+    {
+      "uid": "IIU615UR9",
+      "rid": 101005,
+      "hash": "6ac4cf415b3f7d324c46c31e27bfeb5ce0b59f936077538543d5c2f9ea180eac",
+      "t": 19694,
+      "sid": "STEAM_0:1:49633955",
+      "at": "2026-12-19T11:27:35.000Z",
+      "zip": "00019694_STEAM_0_1_49633955_20261219-112735.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_confusion3-20261219-#IIU615UR9.dem",
+          "off": 73,
+          "size": 177727
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_confusion3-20261219-#IIU615UR9.analysis.json",
+          "off": 177883,
+          "size": 139885
+        },
+        {
+          "type": "replay",
+          "name": "101005.replay.xz",
+          "off": 317814,
+          "size": 23556
         }
       ]
     }

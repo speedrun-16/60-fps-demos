@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-12-18T12:00:05.447Z",
+  "updatedAt": "2026-12-19T12:00:05.825Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -250,9 +250,9 @@
       "manifest": "maps/speedrun_silent/manifest.json"
     },
     "speedrun_confusion3": {
-      "n": 4,
+      "n": 5,
       "best": 8776,
-      "at": "2026-08-24T21:35:47.000Z",
+      "at": "2026-12-19T11:53:50.000Z",
       "manifest": "maps/speedrun_confusion3/manifest.json"
     },
     "speedrun_jeans_short": {
@@ -600,7 +600,7 @@
     "speedrun_runners": {
       "n": 3,
       "best": 16698,
-      "at": "2026-08-26T10:40:35.000Z",
+      "at": "2026-12-19T08:26:15.000Z",
       "manifest": "maps/speedrun_runners/manifest.json"
     },
     "speedrun_joker_maxfps": {
@@ -1048,9 +1048,9 @@
       "manifest": "maps/speedrun_wkr/manifest.json"
     },
     "speedrun_r3x_final": {
-      "n": 4,
+      "n": 5,
       "best": 16881,
-      "at": "2026-05-28T19:06:05Z",
+      "at": "2026-12-19T11:09:33.000Z",
       "manifest": "maps/speedrun_r3x_final/manifest.json"
     },
     "speedrun_ramp-master_ex": {
@@ -1100,6 +1100,12 @@
       "best": 9104,
       "at": "2025-12-27T15:51:04Z",
       "manifest": "maps/speedrun_alcium/manifest.json"
+    },
+    "deathrun_fusion_ancient": {
+      "n": 2,
+      "best": 14238,
+      "at": "2026-12-19T09:47:03.000Z",
+      "manifest": "maps/deathrun_fusion_ancient/manifest.json"
     },
     "speedrun_red_push": {
       "n": 2,
