@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-12-19T18:00:04.642Z",
+  "updatedAt": "2026-12-20T00:00:00.470Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -504,7 +504,7 @@
     "speedrun_1000fps_battle": {
       "n": 12,
       "best": 11974,
-      "at": "2026-11-06T14:38:45.000Z",
+      "at": "2026-12-19T20:41:02.000Z",
       "manifest": "maps/speedrun_1000fps_battle/manifest.json"
     },
     "speedrun_perspective_beta2": {

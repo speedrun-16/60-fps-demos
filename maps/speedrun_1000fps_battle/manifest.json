@@ -1,6 +1,6 @@
 {
   "map": "speedrun_1000fps_battle",
-  "updatedAt": "2026-11-06T18:00:05.402Z",
+  "updatedAt": "2026-12-20T00:00:00.470Z",
   "runs": [
     {
       "uid": "2KL4T81FX",
@@ -177,31 +177,31 @@
       ]
     },
     {
-      "uid": "QZRK9E42O",
-      "rid": 88403,
-      "hash": "ee55aa702a618f0211867f4438adc8b3ff883771ce9e2fc8f26bc5f1cba82605",
-      "t": 12171,
+      "uid": "SZ392SJHU",
+      "rid": 101099,
+      "hash": "3369ec25fcca66b05e62cf41953f9ad2a9206490df6b496f2d7138297b892bac",
+      "t": 12152,
       "sid": "STEAM_0:1:155808091",
-      "at": "2026-08-28T13:39:50.000Z",
-      "zip": "00012171_STEAM_0_1_155808091_20260828-133950.zip",
+      "at": "2026-12-19T20:41:02.000Z",
+      "zip": "00012152_STEAM_0_1_155808091_20261219-204102.zip",
       "files": [
         {
           "type": "dem",
-          "name": "speedrun_1000fps_battle-20260828-#QZRK9E42O.dem",
+          "name": "speedrun_1000fps_battle-20261219-#SZ392SJHU.dem",
           "off": 77,
-          "size": 114139
+          "size": 127601
         },
         {
           "type": "analysis",
-          "name": "speedrun_1000fps_battle-20260828-#QZRK9E42O.analysis.json",
-          "off": 114303,
-          "size": 93393
+          "name": "speedrun_1000fps_battle-20261219-#SZ392SJHU.analysis.json",
+          "off": 127765,
+          "size": 91887
         },
         {
           "type": "replay",
-          "name": "88403.replay.xz",
-          "off": 207741,
-          "size": 13884
+          "name": "101099.replay.xz",
+          "off": 219698,
+          "size": 13616
         }
       ]
     },
