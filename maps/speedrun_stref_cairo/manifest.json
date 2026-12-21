@@ -1,7 +1,36 @@
 {
   "map": "speedrun_stref_cairo",
-  "updatedAt": "2026-12-21T06:00:00.516Z",
+  "updatedAt": "2026-12-21T12:00:00.700Z",
   "runs": [
+    {
+      "uid": "UKZTLA480",
+      "rid": 101288,
+      "hash": "9be226704ee5005bd3a65e8456859f58590db2f4275108eb0e3691fdc363fc42",
+      "t": 22992,
+      "sid": "STEAM_0:1:155808091",
+      "at": "2026-12-21T09:15:15.000Z",
+      "zip": "00022992_STEAM_0_1_155808091_20261221-091515.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_stref_cairo-20261221-#UKZTLA480.dem",
+          "off": 74,
+          "size": 175504
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_stref_cairo-20261221-#UKZTLA480.analysis.json",
+          "off": 175662,
+          "size": 160121
+        },
+        {
+          "type": "replay",
+          "name": "101288.replay.xz",
+          "off": 335829,
+          "size": 26180
+        }
+      ]
+    },
     {
       "uid": "5HBSKU5WU",
       "rid": 101060,
@@ -28,35 +57,6 @@
           "name": "101060.replay.xz",
           "off": 368409,
           "size": 25844
-        }
-      ]
-    },
-    {
-      "uid": "VCQCLCLJ3",
-      "rid": 101254,
-      "hash": "fe9fb2fc7e6c4339835ac76d58c5df53d056f9767ca4c6fcb42c83c707dd0fcd",
-      "t": 23135,
-      "sid": "STEAM_0:1:155808091",
-      "at": "2026-12-21T00:12:16.000Z",
-      "zip": "00023135_STEAM_0_1_155808091_20261221-001216.zip",
-      "files": [
-        {
-          "type": "dem",
-          "name": "speedrun_stref_cairo-20261221-#VCQCLCLJ3.dem",
-          "off": 74,
-          "size": 174110
-        },
-        {
-          "type": "analysis",
-          "name": "speedrun_stref_cairo-20261221-#VCQCLCLJ3.analysis.json",
-          "off": 174268,
-          "size": 159133
-        },
-        {
-          "type": "replay",
-          "name": "101254.replay.xz",
-          "off": 333447,
-          "size": 26548
         }
       ]
     }

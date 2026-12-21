@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_megaz",
+  "updatedAt": "2026-12-21T12:00:00.700Z",
+  "runs": [
+    {
+      "uid": "N62D1ZCGS",
+      "rid": 101272,
+      "hash": "d635da250326053d0a93ff6c46aa87a43e9d8072509ead13f61afccf5d944ccc",
+      "t": 17500,
+      "sid": "STEAM_0:1:155808091",
+      "at": "2026-12-21T08:20:21.000Z",
+      "zip": "00017500_STEAM_0_1_155808091_20261221-082021.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_megaz-20261221-#N62D1ZCGS.dem",
+          "off": 68,
+          "size": 137455
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_megaz-20261221-#N62D1ZCGS.analysis.json",
+          "off": 137601,
+          "size": 125763
+        },
+        {
+          "type": "replay",
+          "name": "101272.replay.xz",
+          "off": 263410,
+          "size": 20988
+        }
+      ]
+    }
+  ]
+}

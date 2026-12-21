@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-12-21T06:00:00.516Z",
+  "updatedAt": "2026-12-21T12:00:00.701Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -821,8 +821,8 @@
     },
     "speedrun_thimple": {
       "n": 3,
-      "best": 31585,
-      "at": "2026-09-18T21:23:28.000Z",
+      "best": 31554,
+      "at": "2026-12-21T11:06:35.000Z",
       "manifest": "maps/speedrun_thimple/manifest.json"
     },
     "deathrun_aztec_hd_v2_rmk": {
@@ -977,8 +977,8 @@
     },
     "speedrun_otton": {
       "n": 2,
-      "best": 17662,
-      "at": "2026-09-19T02:47:26.000Z",
+      "best": 17302,
+      "at": "2026-12-21T10:55:54.000Z",
       "manifest": "maps/speedrun_otton/manifest.json"
     },
     "speedrun_bluepink_v2": {
@@ -1113,6 +1113,12 @@
       "at": "2026-08-20T22:06:37.000Z",
       "manifest": "maps/speedrun_red_push/manifest.json"
     },
+    "speedrun_megaz": {
+      "n": 1,
+      "best": 17500,
+      "at": "2026-12-21T08:20:21.000Z",
+      "manifest": "maps/speedrun_megaz/manifest.json"
+    },
     "deathrun_icemaru": {
       "n": 1,
       "best": 14908,
@@ -1151,8 +1157,8 @@
     },
     "speedrun_stref_cairo": {
       "n": 2,
-      "best": 23059,
-      "at": "2026-12-21T00:12:16.000Z",
+      "best": 22992,
+      "at": "2026-12-21T09:15:15.000Z",
       "manifest": "maps/speedrun_stref_cairo/manifest.json"
     },
     "speedrun_funeral": {
