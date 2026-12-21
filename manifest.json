@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-12-21T12:00:00.701Z",
+  "updatedAt": "2026-12-21T18:00:00.454Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -1048,9 +1048,9 @@
       "manifest": "maps/speedrun_wkr/manifest.json"
     },
     "speedrun_r3x_final": {
-      "n": 5,
+      "n": 6,
       "best": 16881,
-      "at": "2026-12-19T11:09:33.000Z",
+      "at": "2026-12-21T12:50:14.000Z",
       "manifest": "maps/speedrun_r3x_final/manifest.json"
     },
     "speedrun_ramp-master_ex": {
