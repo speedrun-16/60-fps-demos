@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-12-23T00:00:00.455Z",
+  "updatedAt": "2026-12-23T06:00:00.624Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -795,6 +795,12 @@
       "at": "2026-08-31T21:37:03.000Z",
       "manifest": "maps/speedrun_small_white/manifest.json"
     },
+    "speedrun_solivore": {
+      "n": 1,
+      "best": 43624,
+      "at": "2026-12-23T01:54:24.000Z",
+      "manifest": "maps/speedrun_solivore/manifest.json"
+    },
     "speedrun_wampirex": {
       "n": 2,
       "best": 10858,
@@ -815,8 +821,8 @@
     },
     "speedrun_stref_amazon": {
       "n": 1,
-      "best": 23978,
-      "at": "2026-12-22T23:56:38.000Z",
+      "best": 23863,
+      "at": "2026-12-23T00:11:06.000Z",
       "manifest": "maps/speedrun_stref_amazon/manifest.json"
     },
     "deathrun_valley": {
@@ -980,6 +986,12 @@
       "best": 19139,
       "at": "2025-10-08T19:42:42Z",
       "manifest": "maps/speedrun_chemicalz/manifest.json"
+    },
+    "speedrun_azura": {
+      "n": 1,
+      "best": 50497,
+      "at": "2026-12-23T00:53:01.000Z",
+      "manifest": "maps/speedrun_azura/manifest.json"
     },
     "speedrun_ruska_beta1": {
       "n": 1,
