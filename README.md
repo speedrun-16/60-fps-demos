@@ -6,8 +6,8 @@ Personal best demo archive for the 60 FPS category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 218 |
-| Archived PBs | 512 |
+| Maps | 219 |
+| Archived PBs | 513 |
 | Latest Update | 2026-12-22 |
 
 ## Structure
