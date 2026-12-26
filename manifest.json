@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-12-23T18:00:00.472Z",
+  "updatedAt": "2026-12-26T06:00:00.106Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -1118,6 +1118,12 @@
       "best": 19053,
       "at": "2026-08-24T22:43:03.000Z",
       "manifest": "maps/speedrun_russian_hard/manifest.json"
+    },
+    "speedrun_atom": {
+      "n": 1,
+      "best": 23746,
+      "at": "2026-12-26T00:34:18.000Z",
+      "manifest": "maps/speedrun_atom/manifest.json"
     },
     "speedrun_alcium": {
       "n": 1,

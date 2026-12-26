@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_atom",
+  "updatedAt": "2026-12-26T06:00:00.106Z",
+  "runs": [
+    {
+      "uid": "563PMZG51",
+      "rid": 101809,
+      "hash": "cced2db37893db8a80aac34b50190222ceeb15e662856c5c96495bada6397589",
+      "t": 23746,
+      "sid": "STEAM_0:1:155808091",
+      "at": "2026-12-26T00:34:18.000Z",
+      "zip": "00023746_STEAM_0_1_155808091_20261226-003418.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_atom-20261226-#563PMZG51.dem",
+          "off": 67,
+          "size": 184352
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_atom-20261226-#563PMZG51.analysis.json",
+          "off": 184496,
+          "size": 30282
+        },
+        {
+          "type": "replay",
+          "name": "101809.replay.xz",
+          "off": 214824,
+          "size": 28544
+        }
+      ]
+    }
+  ]
+}
