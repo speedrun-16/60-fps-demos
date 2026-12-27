@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-12-27T00:00:00.363Z",
+  "updatedAt": "2026-12-27T12:00:00.085Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -1144,9 +1144,9 @@
       "manifest": "maps/speedrun_alcium/manifest.json"
     },
     "deathrun_fusion_ancient": {
-      "n": 2,
-      "best": 14238,
-      "at": "2026-12-19T09:47:03.000Z",
+      "n": 3,
+      "best": 14232,
+      "at": "2026-12-27T11:58:58.000Z",
       "manifest": "maps/deathrun_fusion_ancient/manifest.json"
     },
     "speedrun_red_push": {
