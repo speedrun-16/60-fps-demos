@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-12-27T12:00:00.085Z",
+  "updatedAt": "2026-12-27T18:00:00.462Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -808,9 +808,9 @@
       "manifest": "maps/speedrun_small_white/manifest.json"
     },
     "speedrun_solivore": {
-      "n": 1,
+      "n": 2,
       "best": 43261,
-      "at": "2026-12-23T11:27:32.000Z",
+      "at": "2026-12-27T17:15:18.000Z",
       "manifest": "maps/speedrun_solivore/manifest.json"
     },
     "speedrun_wampirex": {
@@ -1145,8 +1145,8 @@
     },
     "deathrun_fusion_ancient": {
       "n": 3,
-      "best": 14232,
-      "at": "2026-12-27T11:58:58.000Z",
+      "best": 14214,
+      "at": "2026-12-27T12:40:10.000Z",
       "manifest": "maps/deathrun_fusion_ancient/manifest.json"
     },
     "speedrun_red_push": {

@@ -1,33 +1,33 @@
 {
   "map": "deathrun_fusion_ancient",
-  "updatedAt": "2026-12-27T12:00:00.085Z",
+  "updatedAt": "2026-12-27T18:00:00.462Z",
   "runs": [
     {
-      "uid": "IIJ1IZPGP",
-      "rid": 102278,
-      "hash": "56893a2e36128c6e4ba4e37432b15af9810356c83bc2a2c6a685fd579502bcff",
-      "t": 14232,
+      "uid": "XTEI10A1T",
+      "rid": 102327,
+      "hash": "48686781a2ab6ec2bb7a095effa8f6605a262bf8ec26f5da9b93c3201d0b830c",
+      "t": 14214,
       "sid": "STEAM_0:1:155808091",
-      "at": "2026-12-27T11:58:58.000Z",
-      "zip": "00014232_STEAM_0_1_155808091_20261227-115858.zip",
+      "at": "2026-12-27T12:40:10.000Z",
+      "zip": "00014214_STEAM_0_1_155808091_20261227-124010.zip",
       "files": [
         {
           "type": "dem",
-          "name": "deathrun_fusion_ancient-20261227-#IIJ1IZPGP.dem",
+          "name": "deathrun_fusion_ancient-20261227-#XTEI10A1T.dem",
           "off": 77,
-          "size": 124178
+          "size": 132730
         },
         {
           "type": "analysis",
-          "name": "deathrun_fusion_ancient-20261227-#IIJ1IZPGP.analysis.json",
-          "off": 124342,
-          "size": 19596
+          "name": "deathrun_fusion_ancient-20261227-#XTEI10A1T.analysis.json",
+          "off": 132894,
+          "size": 20724
         },
         {
           "type": "replay",
-          "name": "102278.replay.xz",
-          "off": 143984,
-          "size": 16972
+          "name": "102327.replay.xz",
+          "off": 153664,
+          "size": 16632
         }
       ]
     },
