@@ -1,0 +1,35 @@
+{
+  "map": "deathrun_electromusic",
+  "updatedAt": "2026-12-27T00:00:00.363Z",
+  "runs": [
+    {
+      "uid": "I2K6EN6U1",
+      "rid": 102187,
+      "hash": "a0887e3ccae10e8ce557c91a833aeabec68459f04a5be987b236c0049c4de741",
+      "t": 12413,
+      "sid": "STEAM_0:1:155808091",
+      "at": "2026-12-26T21:34:35.000Z",
+      "zip": "00012413_STEAM_0_1_155808091_20261226-213435.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "deathrun_electromusic-20261226-#I2K6EN6U1.dem",
+          "off": 75,
+          "size": 148742
+        },
+        {
+          "type": "analysis",
+          "name": "deathrun_electromusic-20261226-#I2K6EN6U1.analysis.json",
+          "off": 148902,
+          "size": 17391
+        },
+        {
+          "type": "replay",
+          "name": "102187.replay.xz",
+          "off": 166339,
+          "size": 14856
+        }
+      ]
+    }
+  ]
+}

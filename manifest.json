@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-12-26T06:00:00.106Z",
+  "updatedAt": "2026-12-27T00:00:00.363Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -429,6 +429,12 @@
       "at": "2026-04-09T23:02:55Z",
       "manifest": "maps/speedrun_dust2/manifest.json"
     },
+    "deathrun_3dust_1": {
+      "n": 1,
+      "best": 17679,
+      "at": "2026-12-26T21:13:16.000Z",
+      "manifest": "maps/deathrun_3dust_1/manifest.json"
+    },
     "speedrun_record": {
       "n": 2,
       "best": 15140,
@@ -488,6 +494,12 @@
       "best": 20548,
       "at": "2025-11-19T17:40:15Z",
       "manifest": "maps/speedrun_mnogostrafe2/manifest.json"
+    },
+    "deathrun_electromusic": {
+      "n": 1,
+      "best": 12413,
+      "at": "2026-12-26T21:34:35.000Z",
+      "manifest": "maps/deathrun_electromusic/manifest.json"
     },
     "speedrun_celerior_beta1": {
       "n": 2,
