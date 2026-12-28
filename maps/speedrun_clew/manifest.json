@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_clew",
+  "updatedAt": "2026-12-28T06:00:00.175Z",
+  "runs": [
+    {
+      "uid": "AY55SQ4DV",
+      "rid": 102464,
+      "hash": "290a375dfa7e12b4bdffc90ae55151751508e14351ea03f1f05cadd794465b7d",
+      "t": 50166,
+      "sid": "STEAM_0:1:155808091",
+      "at": "2026-12-28T01:30:27.000Z",
+      "zip": "00050166_STEAM_0_1_155808091_20261228-013027.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_clew-20261228-#AY55SQ4DV.dem",
+          "off": 67,
+          "size": 367733
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_clew-20261228-#AY55SQ4DV.analysis.json",
+          "off": 367877,
+          "size": 52998
+        },
+        {
+          "type": "replay",
+          "name": "102464.replay.xz",
+          "off": 420921,
+          "size": 57356
+        }
+      ]
+    }
+  ]
+}

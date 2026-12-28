@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-12-27T18:00:00.462Z",
+  "updatedAt": "2026-12-28T06:00:00.217Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -1077,6 +1077,12 @@
       "at": "2026-08-31T21:47:44.000Z",
       "manifest": "maps/speedrun_easy_v1/manifest.json"
     },
+    "speedrun_clew": {
+      "n": 1,
+      "best": 50166,
+      "at": "2026-12-28T01:30:27.000Z",
+      "manifest": "maps/speedrun_clew/manifest.json"
+    },
     "speedrun_wkr": {
       "n": 1,
       "best": 18125,
@@ -1104,7 +1110,7 @@
     "speedrun_df_kool_mini7": {
       "n": 4,
       "best": 32980,
-      "at": "2026-08-28T19:44:58.000Z",
+      "at": "2026-12-28T02:58:31.000Z",
       "manifest": "maps/speedrun_df_kool_mini7/manifest.json"
     },
     "speedrun_dust2_kaniel": {
@@ -1168,9 +1174,9 @@
       "manifest": "maps/deathrun_icemaru/manifest.json"
     },
     "speedrun_error": {
-      "n": 1,
-      "best": 10709,
-      "at": "2026-05-17T20:12:16Z",
+      "n": 2,
+      "best": 10692,
+      "at": "2026-12-28T02:01:19.000Z",
       "manifest": "maps/speedrun_error/manifest.json"
     },
     "speedrun_chemical_maxfps": {
