@@ -1,33 +1,33 @@
 {
   "map": "speedrun_gladiel_beta1",
-  "updatedAt": "2026-12-29T06:00:00.259Z",
+  "updatedAt": "2026-12-29T18:00:00.248Z",
   "runs": [
     {
-      "uid": "2TX2Z3IS1",
-      "rid": 102648,
-      "hash": "f98579f16ba18b79526a7ad67aea077471a0aa28ef2c06a447d27a80bbfa1fb1",
-      "t": 39425,
+      "uid": "00G5JIYPO",
+      "rid": 102817,
+      "hash": "f579bdb2d651a761b18702481e52b0ceac02a81ccf844ef7a7f2b0157ff4ba84",
+      "t": 39212,
       "sid": "STEAM_0:1:155808091",
-      "at": "2026-12-29T01:08:09.000Z",
-      "zip": "00039425_STEAM_0_1_155808091_20261229-010809.zip",
+      "at": "2026-12-29T17:17:28.000Z",
+      "zip": "00039212_STEAM_0_1_155808091_20261229-171728.zip",
       "files": [
         {
           "type": "dem",
-          "name": "speedrun_gladiel_beta1-20261229-#2TX2Z3IS1.dem",
+          "name": "speedrun_gladiel_beta1-20261229-#00G5JIYPO.dem",
           "off": 76,
-          "size": 303405
+          "size": 301148
         },
         {
           "type": "analysis",
-          "name": "speedrun_gladiel_beta1-20261229-#2TX2Z3IS1.analysis.json",
-          "off": 303567,
-          "size": 43303
+          "name": "speedrun_gladiel_beta1-20261229-#00G5JIYPO.analysis.json",
+          "off": 301310,
+          "size": 53826
         },
         {
           "type": "replay",
-          "name": "102648.replay.xz",
-          "off": 346916,
-          "size": 45708
+          "name": "102817.replay.xz",
+          "off": 355182,
+          "size": 45752
         }
       ]
     },
