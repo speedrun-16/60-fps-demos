@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-12-29T18:00:00.248Z",
+  "updatedAt": "2026-12-30T00:00:00.177Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -1001,8 +1001,8 @@
     },
     "speedrun_azura": {
       "n": 1,
-      "best": 50035,
-      "at": "2026-12-29T15:14:22.000Z",
+      "best": 49904,
+      "at": "2026-12-29T18:44:32.000Z",
       "manifest": "maps/speedrun_azura/manifest.json"
     },
     "speedrun_ruska_beta1": {
