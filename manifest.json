@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-12-30T00:00:00.177Z",
+  "updatedAt": "2026-12-30T18:00:00.088Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -206,6 +206,12 @@
       "best": 12117,
       "at": "2026-08-05T14:43:51.000Z",
       "manifest": "maps/speedrun_outside_estonia/manifest.json"
+    },
+    "speedrun_ephemera": {
+      "n": 1,
+      "best": 30058,
+      "at": "2026-12-30T16:14:21.000Z",
+      "manifest": "maps/speedrun_ephemera/manifest.json"
     },
     "speedrun_artakey_no_ramp": {
       "n": 2,
