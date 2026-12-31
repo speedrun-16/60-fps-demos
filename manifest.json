@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-12-31T00:00:00.211Z",
+  "updatedAt": "2026-12-31T06:00:00.149Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -209,8 +209,8 @@
     },
     "speedrun_ephemera": {
       "n": 2,
-      "best": 27011,
-      "at": "2026-12-30T23:46:40.000Z",
+      "best": 26911,
+      "at": "2026-12-31T00:24:57.000Z",
       "manifest": "maps/speedrun_ephemera/manifest.json"
     },
     "speedrun_artakey_no_ramp": {
@@ -528,7 +528,7 @@
     "speedrun_1000fps_battle": {
       "n": 12,
       "best": 11974,
-      "at": "2026-12-19T20:41:02.000Z",
+      "at": "2026-12-31T01:16:27.000Z",
       "manifest": "maps/speedrun_1000fps_battle/manifest.json"
     },
     "speedrun_perspective_beta2": {

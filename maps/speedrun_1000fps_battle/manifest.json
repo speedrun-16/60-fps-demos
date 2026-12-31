@@ -1,6 +1,6 @@
 {
   "map": "speedrun_1000fps_battle",
-  "updatedAt": "2026-12-20T00:00:00.470Z",
+  "updatedAt": "2026-12-31T06:00:00.149Z",
   "runs": [
     {
       "uid": "2KL4T81FX",
@@ -148,6 +148,35 @@
       ]
     },
     {
+      "uid": "1HX3IKB1K",
+      "rid": 103182,
+      "hash": "5c5496cc23c0a5aaa3f9b00e9894f98960016edde68a8d95a2a5335a64ae8cb5",
+      "t": 12103,
+      "sid": "STEAM_0:1:155808091",
+      "at": "2026-12-31T01:16:27.000Z",
+      "zip": "00012103_STEAM_0_1_155808091_20261231-011627.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_1000fps_battle-20261231-#1HX3IKB1K.dem",
+          "off": 77,
+          "size": 124316
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_1000fps_battle-20261231-#1HX3IKB1K.analysis.json",
+          "off": 124480,
+          "size": 20802
+        },
+        {
+          "type": "replay",
+          "name": "103182.replay.xz",
+          "off": 145328,
+          "size": 14188
+        }
+      ]
+    },
+    {
       "uid": "EX92QJW6M",
       "rid": 45835,
       "hash": "7994c8c777c591508bd0fb6a4619044833530f86a84af2246f501d3fe2324604",
@@ -173,35 +202,6 @@
           "name": "45835.replay.xz",
           "off": 236956,
           "size": 14604
-        }
-      ]
-    },
-    {
-      "uid": "SZ392SJHU",
-      "rid": 101099,
-      "hash": "3369ec25fcca66b05e62cf41953f9ad2a9206490df6b496f2d7138297b892bac",
-      "t": 12152,
-      "sid": "STEAM_0:1:155808091",
-      "at": "2026-12-19T20:41:02.000Z",
-      "zip": "00012152_STEAM_0_1_155808091_20261219-204102.zip",
-      "files": [
-        {
-          "type": "dem",
-          "name": "speedrun_1000fps_battle-20261219-#SZ392SJHU.dem",
-          "off": 77,
-          "size": 127601
-        },
-        {
-          "type": "analysis",
-          "name": "speedrun_1000fps_battle-20261219-#SZ392SJHU.analysis.json",
-          "off": 127765,
-          "size": 91887
-        },
-        {
-          "type": "replay",
-          "name": "101099.replay.xz",
-          "off": 219698,
-          "size": 13616
         }
       ]
     },
