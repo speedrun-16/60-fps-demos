@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2026-12-31T06:00:00.149Z",
+  "updatedAt": "2027-01-01T00:00:00.195Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -226,7 +226,7 @@
       "manifest": "maps/deathrun_chemical/manifest.json"
     },
     "speedrun_revived_odd_max": {
-      "n": 2,
+      "n": 3,
       "best": 18025,
       "at": "2026-08-01T22:26:44.000Z",
       "manifest": "maps/speedrun_revived_odd_max/manifest.json"
@@ -461,8 +461,8 @@
     },
     "speedrun_df_r7_brigi": {
       "n": 5,
-      "best": 17057,
-      "at": "2026-08-26T14:55:02.000Z",
+      "best": 17021,
+      "at": "2026-08-27T00:07:19.000Z",
       "manifest": "maps/speedrun_df_r7_brigi/manifest.json"
     },
     "speedrun_over": {
@@ -839,8 +839,8 @@
     },
     "speedrun_stref_amazon": {
       "n": 1,
-      "best": 23863,
-      "at": "2026-12-23T00:11:06.000Z",
+      "best": 23666,
+      "at": "2026-12-31T19:26:20.000Z",
       "manifest": "maps/speedrun_stref_amazon/manifest.json"
     },
     "deathrun_valley": {
