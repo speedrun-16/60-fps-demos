@@ -1,7 +1,7 @@
 {
   "category": 0,
   "categoryName": "60 FPS",
-  "updatedAt": "2027-01-01T00:00:00.195Z",
+  "updatedAt": "2027-01-01T18:00:00.046Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 2,
@@ -580,9 +580,9 @@
       "manifest": "maps/speedrun_tr/manifest.json"
     },
     "speedrun_r3x": {
-      "n": 1,
+      "n": 2,
       "best": 21927,
-      "at": "2025-11-20T16:27:24Z",
+      "at": "2027-01-01T15:35:34.000Z",
       "manifest": "maps/speedrun_r3x/manifest.json"
     },
     "speedrun_tiainen_beta1": {
